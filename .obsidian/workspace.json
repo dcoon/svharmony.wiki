@@ -18,8 +18,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "c628ccfd066e1f82",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Lighting.md",
+                "mode": "preview",
+                "source": false
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -146,8 +159,10 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "4a596c7bf879c432",
+  "active": "c628ccfd066e1f82",
   "lastOpenFiles": [
-    "Home.md"
+    "Home.md",
+    "Lighting.md",
+    "Cover.md"
   ]
 }
