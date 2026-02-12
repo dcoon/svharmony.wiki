@@ -70,4 +70,6 @@ HousePowerBus ---|40A| OrionDCDDC
 ```
 
 
-<div style="page-break-after: always"></div>
+### Wakespeed WS500 Wiring
+
+![[Harmony Electrical Diagram-Wakespeed.drawio.svg]]
